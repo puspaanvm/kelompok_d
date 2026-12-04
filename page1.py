@@ -22,13 +22,13 @@ st.caption("Halaman Selamat Datang")
 
 st.markdown("---")
 
-st.subheader("📌 Ringkasan Indikator Utama")
+st.subheader("📌 Ringkasan Utama")
 
 col1, col2, col3 = st.columns(3)
 with col1:
     st.metric("Indikator Utama", "IHK", "Inflasi")
 with col2:
-    st.metric("Nilai Tukar", "Kurs Rupiah", "USD/IDR")
+    st.metric("Nilai Tukar", "Kurs Indonesia", "USD/IDR")
 with col3:
     st.metric("Perdagangan", "Nilai Impor", "Juta USD")
 
