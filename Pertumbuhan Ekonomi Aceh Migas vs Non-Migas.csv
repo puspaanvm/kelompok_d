@@ -1,0 +1,358 @@
+bps_kode_provinsi;bps_nama_provinsi;tahun;triwulan;kategori_pengeluaran;jumlah_pengeluaran;satuan
+11;Aceh;2011;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;0.88;Persen
+11;Aceh;2011;Triwulan I;Pengeluaran Konsumsi LNPRT;0;Persen
+11;Aceh;2011;Triwulan I;Pengeluaran Konsumsi Peerintahan;0.46;Persen
+11;Aceh;2011;Triwulan I;Pembentukan Modal Tetap Bruto;2.62;Persen
+11;Aceh;2011;Triwulan I;Perubahan Inventori;0.09;Persen
+11;Aceh;2011;Triwulan I;Ekspor Barang dan Jasa;-1.71;Persen
+11;Aceh;2011;Triwulan I;Impor Barang dan Jasa;1.3;Persen
+11;Aceh;2011;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;0.7;Persen
+11;Aceh;2011;Triwulan II;Pengeluaran Konsumsi LNPRT;0.03;Persen
+11;Aceh;2011;Triwulan II;Pengeluaran Konsumsi Peerintahan;-2;Persen
+11;Aceh;2011;Triwulan II;Pembentukan Modal Tetap Bruto;3.46;Persen
+11;Aceh;2011;Triwulan II;Perubahan Inventori;-0.16;Persen
+11;Aceh;2011;Triwulan II;Ekspor Barang dan Jasa;-0.28;Persen
+11;Aceh;2011;Triwulan II;Impor Barang dan Jasa;-1.15;Persen
+11;Aceh;2011;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.15;Persen
+11;Aceh;2011;Triwulan III;Pengeluaran Konsumsi LNPRT;0.06;Persen
+11;Aceh;2011;Triwulan III;Pengeluaran Konsumsi Peerintahan;1.21;Persen
+11;Aceh;2011;Triwulan III;Pembentukan Modal Tetap Bruto;3.3;Persen
+11;Aceh;2011;Triwulan III;Perubahan Inventori;-1.68;Persen
+11;Aceh;2011;Triwulan III;Ekspor Barang dan Jasa;0.03;Persen
+11;Aceh;2011;Triwulan III;Impor Barang dan Jasa;0.74;Persen
+11;Aceh;2011;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.89;Persen
+11;Aceh;2011;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.12;Persen
+11;Aceh;2011;Triwulan IV;Pengeluaran Konsumsi Peerintahan;1.65;Persen
+11;Aceh;2011;Triwulan IV;Pembentukan Modal Tetap Bruto;3.28;Persen
+11;Aceh;2011;Triwulan IV;Perubahan Inventori;-0.3;Persen
+11;Aceh;2011;Triwulan IV;Ekspor Barang dan Jasa;-0.03;Persen
+11;Aceh;2011;Triwulan IV;Impor Barang dan Jasa;0.65;Persen
+11;Aceh;2012;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;2;Persen
+11;Aceh;2012;Triwulan I;Pengeluaran Konsumsi LNPRT;0.23;Persen
+11;Aceh;2012;Triwulan I;Pengeluaran Konsumsi Peerintahan;0.54;Persen
+11;Aceh;2012;Triwulan I;Pembentukan Modal Tetap Bruto;2;Persen
+11;Aceh;2012;Triwulan I;Perubahan Inventori;0.7;Persen
+11;Aceh;2012;Triwulan I;Ekspor Barang dan Jasa;-0.7;Persen
+11;Aceh;2012;Triwulan I;Impor Barang dan Jasa;-1.18;Persen
+11;Aceh;2012;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.09;Persen
+11;Aceh;2012;Triwulan II;Pengeluaran Konsumsi LNPRT;0.05;Persen
+11;Aceh;2012;Triwulan II;Pengeluaran Konsumsi Peerintahan;1.77;Persen
+11;Aceh;2012;Triwulan II;Pembentukan Modal Tetap Bruto;1.02;Persen
+11;Aceh;2012;Triwulan II;Perubahan Inventori;1.89;Persen
+11;Aceh;2012;Triwulan II;Ekspor Barang dan Jasa;0.16;Persen
+11;Aceh;2012;Triwulan II;Impor Barang dan Jasa;0.87;Persen
+11;Aceh;2012;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.93;Persen
+11;Aceh;2012;Triwulan III;Pengeluaran Konsumsi LNPRT;0.03;Persen
+11;Aceh;2012;Triwulan III;Pengeluaran Konsumsi Peerintahan;1.04;Persen
+11;Aceh;2012;Triwulan III;Pembentukan Modal Tetap Bruto;0.17;Persen
+11;Aceh;2012;Triwulan III;Perubahan Inventori;0.97;Persen
+11;Aceh;2012;Triwulan III;Ekspor Barang dan Jasa;-0.03;Persen
+11;Aceh;2012;Triwulan III;Impor Barang dan Jasa;1.13;Persen
+11;Aceh;2012;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.5;Persen
+11;Aceh;2012;Triwulan IV;Pengeluaran Konsumsi LNPRT;0;Persen
+11;Aceh;2012;Triwulan IV;Pengeluaran Konsumsi Peerintahan;2.81;Persen
+11;Aceh;2012;Triwulan IV;Pembentukan Modal Tetap Bruto;4.1;Persen
+11;Aceh;2012;Triwulan IV;Perubahan Inventori;0.77;Persen
+11;Aceh;2012;Triwulan IV;Ekspor Barang dan Jasa;-3.19;Persen
+11;Aceh;2012;Triwulan IV;Impor Barang dan Jasa;2.65;Persen
+11;Aceh;2013;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.99;Persen
+11;Aceh;2013;Triwulan I;Pengeluaran Konsumsi LNPRT;-0.04;Persen
+11;Aceh;2013;Triwulan I;Pengeluaran Konsumsi Peerintahan;2.23;Persen
+11;Aceh;2013;Triwulan I;Pembentukan Modal Tetap Bruto;0.39;Persen
+11;Aceh;2013;Triwulan I;Perubahan Inventori;-0.61;Persen
+11;Aceh;2013;Triwulan I;Ekspor Barang dan Jasa;-1.77;Persen
+11;Aceh;2013;Triwulan I;Impor Barang dan Jasa;1.29;Persen
+11;Aceh;2013;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;1.85;Persen
+11;Aceh;2013;Triwulan II;Pengeluaran Konsumsi LNPRT;0.14;Persen
+11;Aceh;2013;Triwulan II;Pengeluaran Konsumsi Peerintahan;2.54;Persen
+11;Aceh;2013;Triwulan II;Pembentukan Modal Tetap Bruto;0.05;Persen
+11;Aceh;2013;Triwulan II;Perubahan Inventori;-2;Persen
+11;Aceh;2013;Triwulan II;Ekspor Barang dan Jasa;0.23;Persen
+11;Aceh;2013;Triwulan II;Impor Barang dan Jasa;1.99;Persen
+11;Aceh;2013;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.39;Persen
+11;Aceh;2013;Triwulan III;Pengeluaran Konsumsi LNPRT;0.19;Persen
+11;Aceh;2013;Triwulan III;Pengeluaran Konsumsi Peerintahan;1.22;Persen
+11;Aceh;2013;Triwulan III;Pembentukan Modal Tetap Bruto;0.54;Persen
+11;Aceh;2013;Triwulan III;Perubahan Inventori;-1.51;Persen
+11;Aceh;2013;Triwulan III;Ekspor Barang dan Jasa;3.1;Persen
+11;Aceh;2013;Triwulan III;Impor Barang dan Jasa;0.29;Persen
+11;Aceh;2013;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.44;Persen
+11;Aceh;2013;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.31;Persen
+11;Aceh;2013;Triwulan IV;Pengeluaran Konsumsi Peerintahan;-1.71;Persen
+11;Aceh;2013;Triwulan IV;Pembentukan Modal Tetap Bruto;-1.57;Persen
+11;Aceh;2013;Triwulan IV;Perubahan Inventori;-1.69;Persen
+11;Aceh;2013;Triwulan IV;Ekspor Barang dan Jasa;3.83;Persen
+11;Aceh;2013;Triwulan IV;Impor Barang dan Jasa;-1.72;Persen
+11;Aceh;2014;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.79;Persen
+11;Aceh;2014;Triwulan I;Pengeluaran Konsumsi LNPRT;0.43;Persen
+11;Aceh;2014;Triwulan I;Pengeluaran Konsumsi Peerintahan;0.53;Persen
+11;Aceh;2014;Triwulan I;Pembentukan Modal Tetap Bruto;3.34;Persen
+11;Aceh;2014;Triwulan I;Perubahan Inventori;-0.6;Persen
+11;Aceh;2014;Triwulan I;Ekspor Barang dan Jasa;-0.43;Persen
+11;Aceh;2014;Triwulan I;Impor Barang dan Jasa;0.71;Persen
+11;Aceh;2014;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;1.87;Persen
+11;Aceh;2014;Triwulan II;Pengeluaran Konsumsi LNPRT;0.44;Persen
+11;Aceh;2014;Triwulan II;Pengeluaran Konsumsi Peerintahan;0.14;Persen
+11;Aceh;2014;Triwulan II;Pembentukan Modal Tetap Bruto;2.03;Persen
+11;Aceh;2014;Triwulan II;Perubahan Inventori;0.27;Persen
+11;Aceh;2014;Triwulan II;Ekspor Barang dan Jasa;-1.35;Persen
+11;Aceh;2014;Triwulan II;Impor Barang dan Jasa;0.01;Persen
+11;Aceh;2014;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.73;Persen
+11;Aceh;2014;Triwulan III;Pengeluaran Konsumsi LNPRT;0.15;Persen
+11;Aceh;2014;Triwulan III;Pengeluaran Konsumsi Peerintahan;0.92;Persen
+11;Aceh;2014;Triwulan III;Pembentukan Modal Tetap Bruto;1.25;Persen
+11;Aceh;2014;Triwulan III;Perubahan Inventori;-0.01;Persen
+11;Aceh;2014;Triwulan III;Ekspor Barang dan Jasa;-1.87;Persen
+11;Aceh;2014;Triwulan III;Impor Barang dan Jasa;0.95;Persen
+11;Aceh;2014;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.51;Persen
+11;Aceh;2014;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.04;Persen
+11;Aceh;2014;Triwulan IV;Pengeluaran Konsumsi Peerintahan;-0.13;Persen
+11;Aceh;2014;Triwulan IV;Pembentukan Modal Tetap Bruto;0;Persen
+11;Aceh;2014;Triwulan IV;Perubahan Inventori;0.57;Persen
+11;Aceh;2014;Triwulan IV;Ekspor Barang dan Jasa;-2.01;Persen
+11;Aceh;2014;Triwulan IV;Impor Barang dan Jasa;-0.76;Persen
+11;Aceh;2015;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.57;Persen
+11;Aceh;2015;Triwulan I;Pengeluaran Konsumsi LNPRT;-0.16;Persen
+11;Aceh;2015;Triwulan I;Pengeluaran Konsumsi Peerintahan;-0.32;Persen
+11;Aceh;2015;Triwulan I;Pembentukan Modal Tetap Bruto;-0.24;Persen
+11;Aceh;2015;Triwulan I;Perubahan Inventori;0.14;Persen
+11;Aceh;2015;Triwulan I;Ekspor Barang dan Jasa;-1.02;Persen
+11;Aceh;2015;Triwulan I;Impor Barang dan Jasa;-0.61;Persen
+11;Aceh;2015;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;1.51;Persen
+11;Aceh;2015;Triwulan II;Pengeluaran Konsumsi LNPRT;-0.19;Persen
+11;Aceh;2015;Triwulan II;Pengeluaran Konsumsi Peerintahan;0.09;Persen
+11;Aceh;2015;Triwulan II;Pembentukan Modal Tetap Bruto;0.2;Persen
+11;Aceh;2015;Triwulan II;Perubahan Inventori;-0.35;Persen
+11;Aceh;2015;Triwulan II;Ekspor Barang dan Jasa;-1.21;Persen
+11;Aceh;2015;Triwulan II;Impor Barang dan Jasa;-0.72;Persen
+11;Aceh;2015;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.79;Persen
+11;Aceh;2015;Triwulan III;Pengeluaran Konsumsi LNPRT;0.02;Persen
+11;Aceh;2015;Triwulan III;Pengeluaran Konsumsi Peerintahan;0.68;Persen
+11;Aceh;2015;Triwulan III;Pembentukan Modal Tetap Bruto;0.58;Persen
+11;Aceh;2015;Triwulan III;Perubahan Inventori;-0.02;Persen
+11;Aceh;2015;Triwulan III;Ekspor Barang dan Jasa;-0.93;Persen
+11;Aceh;2015;Triwulan III;Impor Barang dan Jasa;0.04;Persen
+11;Aceh;2015;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.74;Persen
+11;Aceh;2015;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.01;Persen
+11;Aceh;2015;Triwulan IV;Pengeluaran Konsumsi Peerintahan;2.59;Persen
+11;Aceh;2015;Triwulan IV;Pembentukan Modal Tetap Bruto;4.1;Persen
+11;Aceh;2015;Triwulan IV;Perubahan Inventori;-0.19;Persen
+11;Aceh;2015;Triwulan IV;Ekspor Barang dan Jasa;-2.59;Persen
+11;Aceh;2015;Triwulan IV;Impor Barang dan Jasa;1.87;Persen
+11;Aceh;2016;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;2.08;Persen
+11;Aceh;2016;Triwulan I;Pengeluaran Konsumsi LNPRT;0.09;Persen
+11;Aceh;2016;Triwulan I;Pengeluaran Konsumsi Peerintahan;-4.78;Persen
+11;Aceh;2016;Triwulan I;Pembentukan Modal Tetap Bruto;1.98;Persen
+11;Aceh;2016;Triwulan I;Perubahan Inventori;0.23;Persen
+11;Aceh;2016;Triwulan I;Ekspor Barang dan Jasa;2.34;Persen
+11;Aceh;2016;Triwulan I;Impor Barang dan Jasa;-1.65;Persen
+11;Aceh;2016;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.45;Persen
+11;Aceh;2016;Triwulan II;Pengeluaran Konsumsi LNPRT;0.13;Persen
+11;Aceh;2016;Triwulan II;Pengeluaran Konsumsi Peerintahan;-0.57;Persen
+11;Aceh;2016;Triwulan II;Pembentukan Modal Tetap Bruto;2.92;Persen
+11;Aceh;2016;Triwulan II;Perubahan Inventori;-0.04;Persen
+11;Aceh;2016;Triwulan II;Ekspor Barang dan Jasa;-1.39;Persen
+11;Aceh;2016;Triwulan II;Impor Barang dan Jasa;1.08;Persen
+11;Aceh;2016;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.5;Persen
+11;Aceh;2016;Triwulan III;Pengeluaran Konsumsi LNPRT;0.15;Persen
+11;Aceh;2016;Triwulan III;Pengeluaran Konsumsi Peerintahan;-6.06;Persen
+11;Aceh;2016;Triwulan III;Pembentukan Modal Tetap Bruto;3.4;Persen
+11;Aceh;2016;Triwulan III;Perubahan Inventori;0.2;Persen
+11;Aceh;2016;Triwulan III;Ekspor Barang dan Jasa;-1.85;Persen
+11;Aceh;2016;Triwulan III;Impor Barang dan Jasa;-2.38;Persen
+11;Aceh;2016;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.57;Persen
+11;Aceh;2016;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.2;Persen
+11;Aceh;2016;Triwulan IV;Pengeluaran Konsumsi Peerintahan;-2.86;Persen
+11;Aceh;2016;Triwulan IV;Pembentukan Modal Tetap Bruto;1.3;Persen
+11;Aceh;2016;Triwulan IV;Perubahan Inventori;0.02;Persen
+11;Aceh;2016;Triwulan IV;Ekspor Barang dan Jasa;3.18;Persen
+11;Aceh;2016;Triwulan IV;Impor Barang dan Jasa;0.39;Persen
+11;Aceh;2017;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.54;Persen
+11;Aceh;2017;Triwulan I;Pengeluaran Konsumsi LNPRT;0.25;Persen
+11;Aceh;2017;Triwulan I;Pengeluaran Konsumsi Peerintahan;0;Persen
+11;Aceh;2017;Triwulan I;Pembentukan Modal Tetap Bruto;-0.38;Persen
+11;Aceh;2017;Triwulan I;Perubahan Inventori;-0.13;Persen
+11;Aceh;2017;Triwulan I;Ekspor Barang dan Jasa;4.32;Persen
+11;Aceh;2017;Triwulan I;Impor Barang dan Jasa;-0.13;Persen
+11;Aceh;2017;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.02;Persen
+11;Aceh;2017;Triwulan II;Pengeluaran Konsumsi LNPRT;0.16;Persen
+11;Aceh;2017;Triwulan II;Pengeluaran Konsumsi Peerintahan;-1.86;Persen
+11;Aceh;2017;Triwulan II;Pembentukan Modal Tetap Bruto;-2.94;Persen
+11;Aceh;2017;Triwulan II;Perubahan Inventori;-0.05;Persen
+11;Aceh;2017;Triwulan II;Ekspor Barang dan Jasa;5.99;Persen
+11;Aceh;2017;Triwulan II;Impor Barang dan Jasa;-1.63;Persen
+11;Aceh;2017;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.94;Persen
+11;Aceh;2017;Triwulan III;Pengeluaran Konsumsi LNPRT;0.14;Persen
+11;Aceh;2017;Triwulan III;Pengeluaran Konsumsi Peerintahan;0.92;Persen
+11;Aceh;2017;Triwulan III;Pembentukan Modal Tetap Bruto;0.47;Persen
+11;Aceh;2017;Triwulan III;Perubahan Inventori;-0.13;Persen
+11;Aceh;2017;Triwulan III;Ekspor Barang dan Jasa;5.46;Persen
+11;Aceh;2017;Triwulan III;Impor Barang dan Jasa;0.18;Persen
+11;Aceh;2017;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;2.18;Persen
+11;Aceh;2017;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.04;Persen
+11;Aceh;2017;Triwulan IV;Pengeluaran Konsumsi Peerintahan;4.08;Persen
+11;Aceh;2017;Triwulan IV;Pembentukan Modal Tetap Bruto;-1.22;Persen
+11;Aceh;2017;Triwulan IV;Perubahan Inventori;-0.08;Persen
+11;Aceh;2017;Triwulan IV;Ekspor Barang dan Jasa;0.47;Persen
+11;Aceh;2017;Triwulan IV;Impor Barang dan Jasa;1.51;Persen
+11;Aceh;2018;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;2.8;Persen
+11;Aceh;2018;Triwulan I;Pengeluaran Konsumsi LNPRT;-0.12;Persen
+11;Aceh;2018;Triwulan I;Pengeluaran Konsumsi Peerintahan;-3.63;Persen
+11;Aceh;2018;Triwulan I;Pembentukan Modal Tetap Bruto;0.8;Persen
+11;Aceh;2018;Triwulan I;Perubahan Inventori;0.16;Persen
+11;Aceh;2018;Triwulan I;Ekspor Barang dan Jasa;3.34;Persen
+11;Aceh;2018;Triwulan I;Impor Barang dan Jasa;-1.85;Persen
+11;Aceh;2018;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.09;Persen
+11;Aceh;2018;Triwulan II;Pengeluaran Konsumsi LNPRT;0.03;Persen
+11;Aceh;2018;Triwulan II;Pengeluaran Konsumsi Peerintahan;5.09;Persen
+11;Aceh;2018;Triwulan II;Pembentukan Modal Tetap Bruto;1.46;Persen
+11;Aceh;2018;Triwulan II;Perubahan Inventori;0.02;Persen
+11;Aceh;2018;Triwulan II;Ekspor Barang dan Jasa;0.37;Persen
+11;Aceh;2018;Triwulan II;Impor Barang dan Jasa;3.01;Persen
+11;Aceh;2018;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.75;Persen
+11;Aceh;2018;Triwulan III;Pengeluaran Konsumsi LNPRT;0.16;Persen
+11;Aceh;2018;Triwulan III;Pengeluaran Konsumsi Peerintahan;3.76;Persen
+11;Aceh;2018;Triwulan III;Pembentukan Modal Tetap Bruto;-0.25;Persen
+11;Aceh;2018;Triwulan III;Perubahan Inventori;0.06;Persen
+11;Aceh;2018;Triwulan III;Ekspor Barang dan Jasa;-0.28;Persen
+11;Aceh;2018;Triwulan III;Impor Barang dan Jasa;2.36;Persen
+11;Aceh;2018;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;1.52;Persen
+11;Aceh;2018;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.24;Persen
+11;Aceh;2018;Triwulan IV;Pengeluaran Konsumsi Peerintahan;-2.5;Persen
+11;Aceh;2018;Triwulan IV;Pembentukan Modal Tetap Bruto;2.44;Persen
+11;Aceh;2018;Triwulan IV;Perubahan Inventori;0.04;Persen
+11;Aceh;2018;Triwulan IV;Ekspor Barang dan Jasa;2.75;Persen
+11;Aceh;2018;Triwulan IV;Impor Barang dan Jasa;-0.77;Persen
+11;Aceh;2019;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.32;Persen
+11;Aceh;2019;Triwulan I;Pengeluaran Konsumsi LNPRT;0.45;Persen
+11;Aceh;2019;Triwulan I;Pengeluaran Konsumsi Peerintahan;4.08;Persen
+11;Aceh;2019;Triwulan I;Pembentukan Modal Tetap Bruto;0.92;Persen
+11;Aceh;2019;Triwulan I;Perubahan Inventori;-0.09;Persen
+11;Aceh;2019;Triwulan I;Ekspor Barang dan Jasa;-2.05;Persen
+11;Aceh;2019;Triwulan I;Impor Barang dan Jasa;2.19;Persen
+11;Aceh;2019;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.3;Persen
+11;Aceh;2019;Triwulan II;Pengeluaran Konsumsi LNPRT;0.34;Persen
+11;Aceh;2019;Triwulan II;Pengeluaran Konsumsi Peerintahan;0.04;Persen
+11;Aceh;2019;Triwulan II;Pembentukan Modal Tetap Bruto;1.79;Persen
+11;Aceh;2019;Triwulan II;Perubahan Inventori;0.06;Persen
+11;Aceh;2019;Triwulan II;Ekspor Barang dan Jasa;1.26;Persen
+11;Aceh;2019;Triwulan II;Impor Barang dan Jasa;0.05;Persen
+11;Aceh;2019;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;2.48;Persen
+11;Aceh;2019;Triwulan III;Pengeluaran Konsumsi LNPRT;0.04;Persen
+11;Aceh;2019;Triwulan III;Pengeluaran Konsumsi Peerintahan;1.15;Persen
+11;Aceh;2019;Triwulan III;Pembentukan Modal Tetap Bruto;2.99;Persen
+11;Aceh;2019;Triwulan III;Perubahan Inventori;0.03;Persen
+11;Aceh;2019;Triwulan III;Ekspor Barang dan Jasa;0.09;Persen
+11;Aceh;2019;Triwulan III;Impor Barang dan Jasa;0.53;Persen
+11;Aceh;2019;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;2.39;Persen
+11;Aceh;2019;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.01;Persen
+11;Aceh;2019;Triwulan IV;Pengeluaran Konsumsi Peerintahan;0;Persen
+11;Aceh;2019;Triwulan IV;Pembentukan Modal Tetap Bruto;2.88;Persen
+11;Aceh;2019;Triwulan IV;Perubahan Inventori;0.02;Persen
+11;Aceh;2019;Triwulan IV;Ekspor Barang dan Jasa;-0.1;Persen
+11;Aceh;2019;Triwulan IV;Impor Barang dan Jasa;-0.45;Persen
+11;Aceh;2020;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;2.08;Persen
+11;Aceh;2020;Triwulan I;Pengeluaran Konsumsi LNPRT;-0.11;Persen
+11;Aceh;2020;Triwulan I;Pengeluaran Konsumsi Peerintahan;1.13;Persen
+11;Aceh;2020;Triwulan I;Pembentukan Modal Tetap Bruto;2.39;Persen
+11;Aceh;2020;Triwulan I;Perubahan Inventori;-0.2;Persen
+11;Aceh;2020;Triwulan I;Ekspor Barang dan Jasa;1.45;Persen
+11;Aceh;2020;Triwulan I;Impor Barang dan Jasa;0.04;Persen
+11;Aceh;2020;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;0.01;Persen
+11;Aceh;2020;Triwulan II;Pengeluaran Konsumsi LNPRT;-0.12;Persen
+11;Aceh;2020;Triwulan II;Pengeluaran Konsumsi Peerintahan;-0.46;Persen
+11;Aceh;2020;Triwulan II;Pembentukan Modal Tetap Bruto;2.31;Persen
+11;Aceh;2020;Triwulan II;Perubahan Inventori;-0.93;Persen
+11;Aceh;2020;Triwulan II;Ekspor Barang dan Jasa;-2.78;Persen
+11;Aceh;2020;Triwulan II;Impor Barang dan Jasa;-2.3;Persen
+11;Aceh;2020;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;-0.91;Persen
+11;Aceh;2020;Triwulan III;Pengeluaran Konsumsi LNPRT;0.06;Persen
+11;Aceh;2020;Triwulan III;Pengeluaran Konsumsi Peerintahan;-0.82;Persen
+11;Aceh;2020;Triwulan III;Pembentukan Modal Tetap Bruto;0.69;Persen
+11;Aceh;2020;Triwulan III;Perubahan Inventori;0.14;Persen
+11;Aceh;2020;Triwulan III;Ekspor Barang dan Jasa;0.22;Persen
+11;Aceh;2020;Triwulan III;Impor Barang dan Jasa;-2.43;Persen
+11;Aceh;2020;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;-2.43;Persen
+11;Aceh;2020;Triwulan IV;Pengeluaran Konsumsi LNPRT;-0.11;Persen
+11;Aceh;2020;Triwulan IV;Pengeluaran Konsumsi Peerintahan;-3.17;Persen
+11;Aceh;2020;Triwulan IV;Pembentukan Modal Tetap Bruto;-0.61;Persen
+11;Aceh;2020;Triwulan IV;Perubahan Inventori;0.21;Persen
+11;Aceh;2020;Triwulan IV;Ekspor Barang dan Jasa;-0.18;Persen
+11;Aceh;2020;Triwulan IV;Impor Barang dan Jasa;-4.82;Persen
+11;Aceh;2021;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;-2.97;Persen
+11;Aceh;2021;Triwulan I;Pengeluaran Konsumsi LNPRT;-0.1;Persen
+11;Aceh;2021;Triwulan I;Pengeluaran Konsumsi Peerintahan;-0.33;Persen
+11;Aceh;2021;Triwulan I;Pembentukan Modal Tetap Bruto;0.72;Persen
+11;Aceh;2021;Triwulan I;Perubahan Inventori;0.23;Persen
+11;Aceh;2021;Triwulan I;Ekspor Barang dan Jasa;0.34;Persen
+11;Aceh;2021;Triwulan I;Impor Barang dan Jasa;0.86;Persen
+11;Aceh;2021;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;0.14;Persen
+11;Aceh;2021;Triwulan II;Pengeluaran Konsumsi LNPRT;-0.11;Persen
+11;Aceh;2021;Triwulan II;Pengeluaran Konsumsi Peerintahan;1.62;Persen
+11;Aceh;2021;Triwulan II;Pembentukan Modal Tetap Bruto;0.65;Persen
+11;Aceh;2021;Triwulan II;Perubahan Inventori;1.28;Persen
+11;Aceh;2021;Triwulan II;Ekspor Barang dan Jasa;-0.59;Persen
+11;Aceh;2021;Triwulan II;Impor Barang dan Jasa;-0.02;Persen
+11;Aceh;2021;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.67;Persen
+11;Aceh;2021;Triwulan III;Pengeluaran Konsumsi LNPRT;-0.07;Persen
+11;Aceh;2021;Triwulan III;Pengeluaran Konsumsi Peerintahan;0.07;Persen
+11;Aceh;2021;Triwulan III;Pembentukan Modal Tetap Bruto;-0.3;Persen
+11;Aceh;2021;Triwulan III;Perubahan Inventori;-0.15;Persen
+11;Aceh;2021;Triwulan III;Ekspor Barang dan Jasa;3.8;Persen
+11;Aceh;2021;Triwulan III;Impor Barang dan Jasa;-1.43;Persen
+11;Aceh;2021;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;3.68;Persen
+11;Aceh;2021;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.09;Persen
+11;Aceh;2021;Triwulan IV;Pengeluaran Konsumsi Peerintahan;0.35;Persen
+11;Aceh;2021;Triwulan IV;Pembentukan Modal Tetap Bruto;0.15;Persen
+11;Aceh;2021;Triwulan IV;Perubahan Inventori;-0.33;Persen
+11;Aceh;2021;Triwulan IV;Ekspor Barang dan Jasa;3.22;Persen
+11;Aceh;2021;Triwulan IV;Impor Barang dan Jasa;0.07;Persen
+11;Aceh;2022;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;3.55;Persen
+11;Aceh;2022;Triwulan I;Pengeluaran Konsumsi LNPRT;0.08;Persen
+11;Aceh;2022;Triwulan I;Pengeluaran Konsumsi Peerintahan;0.11;Persen
+11;Aceh;2022;Triwulan I;Pembentukan Modal Tetap Bruto;-0.15;Persen
+11;Aceh;2022;Triwulan I;Perubahan Inventori;0.17;Persen
+11;Aceh;2022;Triwulan I;Ekspor Barang dan Jasa;4.86;Persen
+11;Aceh;2022;Triwulan I;Impor Barang dan Jasa;-1.58;Persen
+11;Aceh;2022;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;2.39;Persen
+11;Aceh;2022;Triwulan II;Pengeluaran Konsumsi LNPRT;0.1;Persen
+11;Aceh;2022;Triwulan II;Pengeluaran Konsumsi Peerintahan;-2.89;Persen
+11;Aceh;2022;Triwulan II;Pembentukan Modal Tetap Bruto;-0.14;Persen
+11;Aceh;2022;Triwulan II;Perubahan Inventori;-0.28;Persen
+11;Aceh;2022;Triwulan II;Ekspor Barang dan Jasa;12.41;Persen
+11;Aceh;2022;Triwulan II;Impor Barang dan Jasa;-0.77;Persen
+11;Aceh;2022;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;1.1;Persen
+11;Aceh;2022;Triwulan III;Pengeluaran Konsumsi LNPRT;0.09;Persen
+11;Aceh;2022;Triwulan III;Pengeluaran Konsumsi Peerintahan;-0.63;Persen
+11;Aceh;2022;Triwulan III;Pembentukan Modal Tetap Bruto;-0.3;Persen
+11;Aceh;2022;Triwulan III;Perubahan Inventori;-0.06;Persen
+11;Aceh;2022;Triwulan III;Ekspor Barang dan Jasa;7.99;Persen
+11;Aceh;2022;Triwulan III;Impor Barang dan Jasa;0.88;Persen
+11;Aceh;2022;Triwulan IV;Pengeluaran Konsumsi Rumah Tangga;-0.32;Persen
+11;Aceh;2022;Triwulan IV;Pengeluaran Konsumsi LNPRT;0.11;Persen
+11;Aceh;2022;Triwulan IV;Pengeluaran Konsumsi Peerintahan;0.9;Persen
+11;Aceh;2022;Triwulan IV;Pembentukan Modal Tetap Bruto;-0.31;Persen
+11;Aceh;2022;Triwulan IV;Perubahan Inventori;0.35;Persen
+11;Aceh;2022;Triwulan IV;Ekspor Barang dan Jasa;13.2;Persen
+11;Aceh;2022;Triwulan IV;Impor Barang dan Jasa;0.46;Persen
+11;Aceh;2023;Triwulan I;Pengeluaran Konsumsi Rumah Tangga;1.77;Persen
+11;Aceh;2023;Triwulan I;Pengeluaran Konsumsi LNPRT;0.1;Persen
+11;Aceh;2023;Triwulan I;Pengeluaran Konsumsi Peerintahan;0.26;Persen
+11;Aceh;2023;Triwulan I;Pembentukan Modal Tetap Bruto;1.49;Persen
+11;Aceh;2023;Triwulan I;Perubahan Inventori;0.84;Persen
+11;Aceh;2023;Triwulan I;Ekspor Barang dan Jasa;0.04;Persen
+11;Aceh;2023;Triwulan I;Impor Barang dan Jasa;0.43;Persen
+11;Aceh;2023;Triwulan II;Pengeluaran Konsumsi Rumah Tangga;1.85;Persen
+11;Aceh;2023;Triwulan II;Pengeluaran Konsumsi LNPRT;0.09;Persen
+11;Aceh;2023;Triwulan II;Pengeluaran Konsumsi Peerintahan;3.6;Persen
+11;Aceh;2023;Triwulan II;Pembentukan Modal Tetap Bruto;2.18;Persen
+11;Aceh;2023;Triwulan II;Perubahan Inventori;0.39;Persen
+11;Aceh;2023;Triwulan II;Ekspor Barang dan Jasa;-1.31;Persen
+11;Aceh;2023;Triwulan II;Impor Barang dan Jasa;2.12;Persen
+11;Aceh;2023;Triwulan III;Pengeluaran Konsumsi Rumah Tangga;2.21;Persen
+11;Aceh;2023;Triwulan III;Pengeluaran Konsumsi LNPRT;0.01;Persen
+11;Aceh;2023;Triwulan III;Pengeluaran Konsumsi Peerintahan;1.08;Persen
+11;Aceh;2023;Triwulan III;Pembentukan Modal Tetap Bruto;2.35;Persen
+11;Aceh;2023;Triwulan III;Perubahan Inventori;0.59;Persen
+11;Aceh;2023;Triwulan III;Ekspor Barang dan Jasa;7.84;Persen
+11;Aceh;2023;Triwulan III;Impor Barang dan Jasa;10.32;Persen
