@@ -11,5 +11,5 @@
 import streamlit as st
 
 st.title("👥 Profil Pembuat Website")
-st.caption("Profil")
+st.caption("Profil  BAGIAN NADA")
 
