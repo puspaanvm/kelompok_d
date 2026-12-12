@@ -4,13 +4,14 @@ import pandas as pd
 from pathlib import Path
 
 # ==========================================
-# PENGATURAN DATA
+# PENGATURAN FILE
 # ==========================================
 
 FILE_PATH = (
     Path(__file__).resolve().parent
     / "sumber-pertumbuhan-ekonomi-y-on-y-menurut-pengeluaran.csv"
 )
+
 
 # ==========================================
 # TEMA WARNA PAGE 1
@@ -35,89 +36,94 @@ html, body, [class*="css"], .stApp {
 }
 
 /* HEADER */
-.dashboard-header {
+.data-header {
     background: linear-gradient(110deg, #2B0A0D, #5C1216, #8C1A1C);
     padding: 38px 42px;
     border-radius: 20px;
-    color: white;
-    margin-bottom: 25px;
     border-bottom: 5px solid #E0A526;
+    margin-bottom: 28px;
 }
 
-.dashboard-header .tag {
+.data-tag {
     color: #F6D083;
     font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1px;
-}
-
-.dashboard-header h1 {
-    color: white;
-    font-size: 32px;
     font-weight: 800;
-    margin: 12px 0;
+    letter-spacing: 1.2px;
 }
 
-.dashboard-header p {
-    color: #F6E6E6;
+.data-header h1 {
+    color: #FFFFFF !important;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 13px 0;
+}
+
+.data-header p {
+    color: #F6E6E6 !important;
     font-size: 15px;
-    margin-bottom: 0;
+    margin: 0;
+    line-height: 1.7;
 }
 
 /* JUDUL BAGIAN */
-.section-heading {
-    color: #2B0A0D;
+.section-title {
+    color: #2B0A0D !important;
     font-size: 23px;
     font-weight: 800;
     margin-top: 30px;
-    margin-bottom: 13px;
+    margin-bottom: 14px;
 }
 
 /* KARTU STATISTIK */
 div[data-testid="stMetric"] {
-    background: white;
+    background: #FFFFFF !important;
     border: 1px solid #E6DEDE;
     border-left: 5px solid #E0A526;
-    border-radius: 14px;
-    padding: 18px;
-    box-shadow: 0 5px 15px rgba(43,10,13,0.07);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 16px rgba(43,10,13,0.07);
 }
 
-div[data-testid="stMetricLabel"] {
-    color: #6A5757;
-    font-weight: 600;
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] p {
+    color: #6A5757 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
 }
 
-div[data-testid="stMetricValue"] {
-    color: #2B0A0D;
-    font-weight: 800;
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] div {
+    color: #2B0A0D !important;
+    font-weight: 800 !important;
 }
 
-/* PANEL */
-.panel {
-    background: white;
-    padding: 22px;
-    border-radius: 16px;
+/* KOTAK INFORMASI */
+.info-panel {
+    background: #FFFFFF;
     border: 1px solid #E6DEDE;
-    box-shadow: 0 4px 15px rgba(43,10,13,0.05);
-    margin-bottom: 15px;
-}
-
-.info-box {
-    background: #F9F0E1;
     border-left: 5px solid #E0A526;
-    padding: 15px 18px;
-    border-radius: 9px;
-    color: #4A3B3B;
+    padding: 17px 20px;
+    border-radius: 12px;
+    margin-top: 18px;
+    color: #4A3B3B !important;
     font-size: 14px;
-    margin: 15px 0;
 }
 
-/* FILTER */
-.stSelectbox label, .stMultiSelect label,
-.stSlider label {
-    color: #2B0A0D;
-    font-weight: 700;
+/* PENCARIAN */
+.stTextInput label {
+    color: #2B0A0D !important;
+    font-weight: 700 !important;
+}
+
+.stTextInput input {
+    background: #FFFFFF !important;
+    color: #2B0A0D !important;
+    border: 1px solid #C9B7B7 !important;
+    border-radius: 10px !important;
+}
+
+.stTextInput input::placeholder {
+    color: #8A7777 !important;
 }
 
 /* TABEL */
@@ -127,68 +133,94 @@ div[data-testid="stDataFrame"] {
     overflow: hidden;
 }
 
+/* DOWNLOAD BUTTON */
+.stDownloadButton button {
+    background: #2B0A0D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #E0A526 !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    padding: 10px 20px !important;
+}
+
+.stDownloadButton button:hover {
+    background: #5C1216 !important;
+    color: #FFFFFF !important;
+    border-color: #E0A526 !important;
+}
+
 /* FOOTER */
 .footer {
     border-top: 1px solid #DDD0D0;
     padding-top: 18px;
-    margin-top: 35px;
-    color: #6A5757;
+    margin-top: 40px;
+    color: #6A5757 !important;
     text-align: center;
     font-size: 13px;
 }
+
 </style>
 """, unsafe_allow_html=True)
 
 
 # ==========================================
-# MEMUAT DATA
+# MEMUAT DATA CSV
 # ==========================================
 
 @st.cache_data
-def load_data(path):
-    try:
-        data = pd.read_csv(path, sep=";", encoding="utf-8-sig")
-    except UnicodeDecodeError:
-        data = pd.read_csv(path, sep=None, engine="python", encoding="latin-1")
+def load_data():
+    df = pd.read_csv(
+        FILE_PATH,
+        sep=";",
+        encoding="utf-8-sig"
+    )
 
-    data.columns = data.columns.astype(str).str.strip()
-    return data
+    df.columns = df.columns.astype(str).str.strip()
 
+    return df
+
+
+# ==========================================
+# MENJALANKAN HALAMAN
+# ==========================================
 
 def run():
 
-    # Cek file
+    # Memeriksa file CSV
     if not FILE_PATH.exists():
         st.error("File CSV tidak ditemukan.")
 
         st.write("Pastikan file CSV berada satu folder dengan page2.py.")
-        st.write("Nama file yang sedang dicari:")
         st.code(FILE_PATH.name)
 
         return
 
+    # Membaca data
     try:
-        df = load_data(FILE_PATH)
+        df = load_data()
 
     except Exception as e:
-        st.error(f"Data gagal dibaca: {e}")
+        st.error(f"Terjadi kesalahan saat membaca data: {e}")
         return
 
     if df.empty:
-        st.warning("File CSV tidak memiliki data.")
+        st.warning("Dataset masih kosong.")
         return
 
     # ======================================
-    # HEADER
+    # HEADER HALAMAN
     # ======================================
 
     st.markdown("""
-    <div class="dashboard-header">
-        <div class="tag">📊 DASHBOARD DATA EKONOMI</div>
+    <div class="data-header">
+        <div class="data-tag">📊 DATA CENTER · KELOMPOK 007</div>
+
         <h1>Data Pertumbuhan Ekonomi Aceh</h1>
+
         <p>
-            Menampilkan perkembangan dan perbandingan pertumbuhan
-            ekonomi Aceh dengan dan tanpa sektor minyak dan gas bumi.
+            Halaman ini menyajikan kumpulan data pertumbuhan ekonomi
+            Aceh berdasarkan kategori pengeluaran yang digunakan
+            dalam penelitian.
         </p>
     </div>
     """, unsafe_allow_html=True)
@@ -197,191 +229,154 @@ def run():
     # MENGENALI KOLOM DATA
     # ======================================
 
-    # Membersihkan data angka
-    for col in df.columns:
-        if df[col].dtype == "object":
-            cleaned = (
-                df[col].astype(str)
-                .str.strip()
-                .str.replace("%", "", regex=False)
-            )
+    year_col = next(
+        (col for col in df.columns if col.lower() == "tahun"),
+        None
+    )
 
-            # Mengubah desimal koma menjadi titik
-            cleaned = cleaned.str.replace(",", ".", regex=False)
+    category_col = next(
+        (
+            col for col in df.columns
+            if col.lower() == "kategori_pengeluaran"
+        ),
+        None
+    )
 
-            converted = pd.to_numeric(cleaned, errors="coerce")
+    # Ringkasan periode
+    if year_col:
+        years = pd.to_numeric(
+            df[year_col], errors="coerce"
+        ).dropna()
 
-            if converted.notna().sum() >= max(2, len(df) * 0.5):
-                df[col] = converted
+        if not years.empty:
+            period = f"{int(years.min())} – {int(years.max())}"
+        else:
+            period = "-"
+    else:
+        period = "-"
 
-    # Mencari kolom tahun
-    year_col = None
-
-    for col in df.columns:
-        if any(word in col.lower() for word in ["tahun", "year", "periode"]):
-            year_col = col
-            break
-
-    # Mencari kolom angka
-    numeric_cols = [
-        col for col in df.select_dtypes(include="number").columns
-        if col != year_col
-    ]
+    # Jumlah kategori
+    if category_col:
+        total_categories = df[category_col].nunique()
+    else:
+        total_categories = "-"
 
     # ======================================
     # RINGKASAN DATA
     # ======================================
 
     st.markdown(
-        '<div class="section-heading">📌 Ringkasan Data</div>',
+        '<div class="section-title">📌 Ringkasan Data</div>',
         unsafe_allow_html=True
     )
 
-    if year_col:
-        years = sorted(df[year_col].dropna().unique())
-        period_text = (
-            f"{years[0]} – {years[-1]}" if len(years) > 0 else "-"
+    col1, col2, col3 = st.columns(3)
+
+    with col1:
+        st.metric(
+            label="Jumlah Observasi",
+            value=f"{len(df):,}"
         )
-    else:
-        years = []
-        period_text = "Tidak tersedia"
 
-    c1, c2, c3 = st.columns(3)
+    with col2:
+        st.metric(
+            label="Periode Pengamatan",
+            value=period
+        )
 
-    with c1:
-        st.metric("Jumlah Observasi", f"{len(df):,}")
-
-    with c2:
-        st.metric("Periode Pengamatan", period_text)
-
-    with c3:
-        st.metric("Jumlah Indikator Angka", len(numeric_cols))
+    with col3:
+        st.metric(
+            label="Jumlah Kategori",
+            value=total_categories
+        )
 
     st.markdown("""
-    <div class="info-box">
-        💡 Gunakan filter di bawah untuk memilih periode dan indikator
-        yang ingin ditampilkan.
+    <div class="info-panel">
+        💡 Dataset ini menampilkan data mentah yang dapat dicari
+        dan diunduh untuk kebutuhan analisis penelitian.
     </div>
     """, unsafe_allow_html=True)
 
     # ======================================
-    # FILTER DATA
+    # PENCARIAN DATA
     # ======================================
 
     st.markdown(
-        '<div class="section-heading">⚙️ Filter Data</div>',
+        '<div class="section-title">🔎 Pencarian Data</div>',
         unsafe_allow_html=True
     )
 
-    filtered_df = df.copy()
-
-    if year_col and len(years) >= 2:
-        selected_years = st.select_slider(
-            "Pilih rentang tahun",
-            options=years,
-            value=(years[0], years[-1])
-        )
-
-        filtered_df = filtered_df[
-            (filtered_df[year_col] >= selected_years[0]) &
-            (filtered_df[year_col] <= selected_years[1])
-        ]
-
-    elif year_col and len(years) == 1:
-        st.caption(f"Tahun pengamatan: {years[0]}")
-
-    if numeric_cols:
-        default_cols = numeric_cols[:min(2, len(numeric_cols))]
-
-        selected_cols = st.multiselect(
-            "Pilih indikator yang ingin dibandingkan",
-            options=numeric_cols,
-            default=default_cols
-        )
-    else:
-        selected_cols = []
-
-    # ======================================
-    # VISUALISASI
-    # ======================================
-
-    st.markdown(
-        '<div class="section-heading">📈 Visualisasi Pertumbuhan Ekonomi</div>',
-        unsafe_allow_html=True
+    search_query = st.text_input(
+        "Cari data berdasarkan tahun, triwulan, kategori, atau nilai",
+        placeholder="Contoh: Aceh, 2011, Triwulan IV...",
+        key="search_data"
     )
 
-    if selected_cols:
-
-        if year_col:
-            chart_data = filtered_df[[year_col] + selected_cols].copy()
-            chart_data = chart_data.dropna(subset=[year_col])
-            chart_data = chart_data.set_index(year_col)
-
-            st.markdown(
-                '<div class="panel">',
-                unsafe_allow_html=True
+    # Memfilter berdasarkan pencarian
+    if search_query:
+        search_mask = df.astype(str).apply(
+            lambda column: column.str.contains(
+                search_query,
+                case=False,
+                regex=False,
+                na=False
             )
+        ).any(axis=1)
 
-            st.line_chart(
-                chart_data,
-                use_container_width=True
-            )
-
-            st.markdown(
-                '</div>',
-                unsafe_allow_html=True
-            )
-
-        else:
-            st.bar_chart(
-                filtered_df[selected_cols],
-                use_container_width=True
-            )
-
-        # Statistik indikator pertama
-        main_col = selected_cols[0]
-        values = filtered_df[main_col].dropna()
-
-        if not values.empty:
-            st.markdown(
-                '<div class="section-heading">🔎 Statistik Indikator</div>',
-                unsafe_allow_html=True
-            )
-
-            a, b, c = st.columns(3)
-
-            with a:
-                st.metric("Nilai Tertinggi", f"{values.max():.2f}")
-
-            with b:
-                st.metric("Nilai Terendah", f"{values.min():.2f}")
-
-            with c:
-                st.metric("Nilai Rata-rata", f"{values.mean():.2f}")
+        display_df = df[search_mask].copy()
 
     else:
-        st.info(
-            "Belum ada indikator angka yang dipilih. "
-            "Pastikan data CSV memiliki kolom angka."
-        )
+        display_df = df.copy()
 
     # ======================================
     # TABEL DATA
     # ======================================
 
     st.markdown(
-        '<div class="section-heading">📋 Tabel Data Pertumbuhan Ekonomi</div>',
+        '<div class="section-title">📋 Tabel Data Mentah</div>',
         unsafe_allow_html=True
     )
 
     st.caption(
-        "Berikut merupakan data sesuai periode yang dipilih pada filter."
+        f"Menampilkan {len(display_df):,} dari {len(df):,} baris data."
     )
 
-    st.dataframe(
-        filtered_df,
-        use_container_width=True,
-        hide_index=True
+    if display_df.empty:
+        st.warning(
+            "Data yang kamu cari tidak ditemukan. "
+            "Coba gunakan kata kunci lainnya."
+        )
+
+    else:
+        st.dataframe(
+            display_df,
+            use_container_width=True,
+            hide_index=True,
+            height=480
+        )
+
+    # ======================================
+    # DOWNLOAD CSV
+    # ======================================
+
+    st.markdown("<br>", unsafe_allow_html=True)
+
+    csv_data = display_df.to_csv(
+        index=False,
+        sep=";",
+        encoding="utf-8-sig"
+    )
+
+    st.download_button(
+        label="⬇️ Download Data CSV",
+        data=csv_data,
+        file_name="data_pertumbuhan_ekonomi_aceh.csv",
+        mime="text/csv",
+        use_container_width=False
+    )
+
+    st.caption(
+        "File yang diunduh mengikuti hasil pencarian yang sedang ditampilkan."
     )
 
     # ======================================
