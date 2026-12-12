@@ -2,465 +2,551 @@
 import streamlit as st
 import pandas as pd
 from pathlib import Path
+from html import escape
+from textwrap import dedent
+import re
 
-# ==========================================
-# PENGATURAN FILE
-# ==========================================
+# ==================================================
+# 1. PENGATURAN FILE
+# ==================================================
 
 BASE_DIR = Path(__file__).resolve().parent
 
-FILE_PATH = BASE_DIR / "sumber-pertumbuhan-ekonomi-y-on-y-menurut-pengeluaran.csv"
+NAMA_FILE = "sumber-pertumbuhan-ekonomi-y-on-y-menurut-pengeluaran.csv"
+FILE_PATH = BASE_DIR / NAMA_FILE
 
-# Foto Masjid Raya Baiturrahman
-IMAGE_URL = "https://upload.wikimedia.org/wikipedia/commons/e/ed/Masjid_Baiturrahman_Banda_Aceh.jpg"
+IMAGE_URL = (
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/"
+    "Masjid_Baiturrahman_Banda_Aceh.jpg"
+)
 
 
-# ==========================================
-# DESAIN HALAMAN
-# ==========================================
+# ==================================================
+# 2. FUNGSI MENAMPILKAN HTML
+# ==================================================
 
-st.markdown("""
+def render_html(content):
+    """
+    Membersihkan indentasi HTML agar tidak dianggap
+    sebagai blok kode oleh Streamlit.
+    """
+    st.markdown(
+        dedent(content).strip(),
+        unsafe_allow_html=True
+    )
+
+
+# ==================================================
+# 3. CSS PAGE 2
+# ==================================================
+
+render_html("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
-.stApp {
-    background-color: #F7F5F3;
+/* FONT KHUSUS PAGE 2 */
+.hero,
+.summary-card,
+.section-title,
+.section-description,
+.modern-table,
+.footer {
+    font-family: "Segoe UI", Arial, sans-serif !important;
 }
 
-html, body, [class*="css"] {
-    font-family: 'Plus Jakarta Sans', sans-serif !important;
+/* UKURAN TULISAN */
+.hero-title {
+    font-size: 34px !important;
 }
 
-.block-container {
-    max-width: 1250px;
-    padding-top: 2rem;
-    padding-bottom: 3rem;
-}
-
-/* HEADER */
-.data-hero {
-    background-color: #541319;
-    background-image:
-        linear-gradient(90deg, rgba(48,8,13,0.94), rgba(84,19,25,0.75), rgba(50,10,15,0.25)),
-        url("https://upload.wikimedia.org/wikipedia/commons/e/ed/Masjid_Baiturrahman_Banda_Aceh.jpg");
-    background-size: cover;
-    background-position: center;
-    border-radius: 22px;
-    border-bottom: 6px solid #DCA83D;
-    padding: 65px 45px;
-    min-height: 310px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    box-shadow: 0 12px 28px rgba(50,10,15,0.13);
-    margin-bottom: 35px;
-}
-
-.hero-badge {
-    display: inline-block;
-    width: fit-content;
-    color: #F7D58F;
-    background: rgba(220,168,61,0.18);
-    border: 1px solid #DCA83D;
-    border-radius: 30px;
-    padding: 9px 17px;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 20px;
-}
-
-.data-hero h1 {
-    color: #FFFFFF !important;
-    font-size: 36px !important;
-    line-height: 1.3 !important;
-    font-weight: 800 !important;
-    max-width: 700px;
-    margin: 0 0 15px 0 !important;
-}
-
-.data-hero p {
-    color: #FFFFFF !important;
-    font-size: 15px !important;
-    line-height: 1.9 !important;
-    max-width: 650px;
-    margin: 0 !important;
-}
-
-/* JUDUL BAGIAN */
-.section-heading {
-    color: #4A1118 !important;
-    font-size: 22px;
-    font-weight: 800;
-    margin-top: 32px;
-    margin-bottom: 17px;
-}
-
-/* KARTU RINGKASAN */
-.summary-card {
-    background: #F5E8D2;
-    border: 1px solid #E6C98E;
-    border-left: 6px solid #DCA83D;
-    border-radius: 16px;
-    padding: 23px 20px;
-    min-height: 120px;
-    box-shadow: 0 6px 18px rgba(55,15,20,0.08);
-}
-
-.summary-label {
-    color: #684A36 !important;
-    font-size: 13px;
-    font-weight: 700;
-    margin-bottom: 13px;
+.hero-subtitle {
+    font-size: 16px !important;
 }
 
 .summary-value {
-    color: #541319 !important;
-    font-size: 27px;
-    font-weight: 800;
-    line-height: 1.3;
+    font-size: 27px !important;
 }
 
-/* PANEL INFORMASI */
-.info-panel {
-    background: #FFF9EC;
-    border: 1px solid #F0DDAF;
-    border-left: 5px solid #DCA83D;
-    border-radius: 12px;
-    padding: 17px 20px;
-    color: #493A2D !important;
-    font-size: 13px;
-    line-height: 1.8;
-    margin-top: 20px;
-}
-
-.info-panel strong {
-    color: #541319 !important;
-}
-
-/* PENCARIAN */
-.stTextInput label {
-    color: #541319 !important;
-    font-weight: 700 !important;
-    font-size: 14px !important;
-}
-
-.stTextInput input {
-    background: #FFFFFF !important;
-    color: #321014 !important;
-    -webkit-text-fill-color: #321014 !important;
-    border: 1px solid #D8C7C4 !important;
-    border-radius: 12px !important;
-    min-height: 48px;
-}
-
-.stTextInput input::placeholder {
-    color: #8B7775 !important;
-    -webkit-text-fill-color: #8B7775 !important;
-}
-
-/* INFORMASI HASIL */
-.result-panel {
-    background: #FFFFFF;
-    border: 1px solid #E8DEDA;
-    border-left: 5px solid #DCA83D;
-    border-radius: 11px;
-    padding: 15px 18px;
-    color: #541319 !important;
-    font-size: 13px;
-    font-weight: 700;
-    margin: 12px 0 16px 0;
-}
-
-/* TABEL */
-div[data-testid="stDataFrame"] {
-    border: 1px solid #E2D5D2;
-    border-radius: 13px;
+/* HEADER FOTO */
+.hero {
+    min-height: 270px;
+    padding: 35px;
+    border-radius: 18px;
     overflow: hidden;
-    background: #FFFFFF;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(75, 15, 34, 0.90),
+            rgba(75, 15, 34, 0.60),
+            rgba(75, 15, 34, 0.10)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/e/ed/Masjid_Baiturrahman_Banda_Aceh.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
 }
 
-/* DOWNLOAD */
-.stDownloadButton button {
-    background: #541319 !important;
-    color: #FFFFFF !important;
-    border: 1px solid #DCA83D !important;
-    border-radius: 12px !important;
-    padding: 12px 21px !important;
-    font-weight: 700 !important;
+.hero-content {
+    max-width: 650px;
 }
 
-.stDownloadButton button:hover {
-    background: #7A2028 !important;
-    color: #FFFFFF !important;
-    border-color: #E9BD62 !important;
+.hero-title {
+    color: #FFFFFF;
+    font-weight: 750;
+    line-height: 1.25;
+    margin-bottom: 12px;
 }
 
-/* CAPTION */
-[data-testid="stCaptionContainer"],
-[data-testid="stCaptionContainer"] p {
-    color: #70595A !important;
-    opacity: 1 !important;
-    font-size: 12px !important;
+.hero-subtitle {
+    color: #FFF1E6;
+    line-height: 1.6;
+}
+
+/* TIGA KOTAK RINGKASAN SAJA */
+.summary-card {
+    min-height: 112px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #C9A45F;
+    box-shadow: 0 4px 12px rgba(70, 25, 38, 0.12);
+    position: relative;
+    overflow: hidden;
+}
+
+.card-one {
+    background: linear-gradient(135deg, #651B32, #842C48);
+}
+
+.card-two {
+    background: linear-gradient(135deg, #7A3048, #9A5261);
+}
+
+.card-three {
+    background: linear-gradient(135deg, #512333, #703044);
+}
+
+.summary-label {
+    color: #F5D68B;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.summary-value {
+    color: #FFFFFF;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+/* JUDUL BAGIAN */
+.section-title {
+    color: #651B32;
+    font-size: 22px;
+    font-weight: 750;
+    margin-top: 24px;
+    margin-bottom: 5px;
+}
+
+.section-description {
+    color: #78635B;
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+/* INPUT PENCARIAN */
+div[data-testid="stTextInput"] input {
+    border-radius: 10px;
+    min-height: 45px;
+    font-size: 15px !important;
+}
+
+/* TOMBOL DOWNLOAD */
+div.stDownloadButton > button {
+    background: #651B32;
+    color: #F5D68B;
+    border: 1px solid #B68A43;
+    border-radius: 10px;
+    padding: 11px 20px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+div.stDownloadButton > button:hover {
+    background: #842C48;
+    color: #FFFFFF;
+    border-color: #D7B66E;
+}
+
+/* TABEL DATA */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.modern-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: separate;
+    border-spacing: 0 7px;
+    font-size: 14px;
+}
+
+/* HEADER TABEL */
+.modern-table thead th {
+    background: #651B32;
+    color: #F5D68B;
+    padding: 16px 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.modern-table thead th:first-child {
+    border-radius: 10px 0 0 10px;
+}
+
+.modern-table thead th:last-child {
+    border-radius: 0 10px 10px 0;
+}
+
+/* SELURUH BARIS DATA */
+.modern-table tbody tr {
+    background: #F1E6D6;
+    transition: background 0.2s ease;
+}
+
+.modern-table tbody tr:nth-child(even) {
+    background: #E8D8C2;
+}
+
+.modern-table tbody tr:hover {
+    background: #D9C19D;
+}
+
+.modern-table tbody td {
+    color: #49303A;
+    padding: 15px;
+    border-top: 1px solid #DDCBB2;
+    border-bottom: 1px solid #DDCBB2;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.modern-table tbody td:first-child {
+    border-left: 4px solid #B68A43;
+    border-radius: 9px 0 0 9px;
+    font-weight: 600;
+}
+
+.modern-table tbody td:last-child {
+    border-radius: 0 9px 9px 0;
 }
 
 /* FOOTER */
 .footer {
-    border-top: 1px solid #E1D6D2;
-    margin-top: 45px;
-    padding-top: 20px;
     text-align: center;
-    color: #755D5D !important;
+    color: #806B62;
     font-size: 12px;
+    margin-top: 28px;
+    padding: 12px;
 }
 
-@media (max-width: 700px) {
-    .data-hero {
-        padding: 35px 22px;
-        min-height: 280px;
-    }
-    .data-hero h1 {
-        font-size: 27px !important;
-    }
-    .summary-value {
-        font-size: 22px;
-    }
-}
 </style>
-""", unsafe_allow_html=True)
+""")
 
 
-# ==========================================
-# MEMBACA DATA
-# ==========================================
+# ==================================================
+# 4. MEMBACA DATA CSV
+# ==================================================
 
 @st.cache_data
-def load_data():
+def load_data(file_path):
+
     try:
         data = pd.read_csv(
-            FILE_PATH,
+            file_path,
             sep=None,
             engine="python",
+            dtype=str,
+            keep_default_na=False,
             encoding="utf-8-sig"
         )
-
-        if len(data.columns) == 1:
-            data = pd.read_csv(
-                FILE_PATH,
-                sep=";",
-                encoding="utf-8-sig"
-            )
 
     except Exception:
         data = pd.read_csv(
-            FILE_PATH,
-            sep=";",
+            file_path,
+            dtype=str,
+            keep_default_na=False,
             encoding="utf-8-sig"
         )
 
-    data.columns = data.columns.astype(str).str.strip()
     return data
 
 
-# ==========================================
-# FUNGSI UTAMA
-# ==========================================
+# ==================================================
+# 5. MENGAMBIL PERIODE DATA
+# ==================================================
+
+def get_period(data):
+
+    year_column = next(
+        (
+            col for col in data.columns
+            if "tahun" in str(col).lower()
+        ),
+        None
+    )
+
+    if year_column is None:
+        return "-"
+
+    years = []
+
+    for value in data[year_column]:
+
+        match = re.search(r"(19|20)\d{2}", str(value))
+
+        if match:
+            years.append(int(match.group(0)))
+
+    if not years:
+        return "-"
+
+    return f"{min(years)}–{max(years)}"
+
+
+# ==================================================
+# 6. MEMBUAT TABEL HTML
+# ==================================================
+
+def create_html_table(data):
+
+    headers = "".join(
+        f"<th>{escape(str(column))}</th>"
+        for column in data.columns
+    )
+
+    rows = []
+
+    for _, row in data.iterrows():
+
+        cells = "".join(
+            f"<td>{escape(str(value))}</td>"
+            for value in row
+        )
+
+        rows.append(f"<tr>{cells}</tr>")
+
+    table_html = f"""
+    <div class="table-container">
+        <table class="modern-table">
+            <thead>
+                <tr>{headers}</tr>
+            </thead>
+            <tbody>
+                {''.join(rows)}
+            </tbody>
+        </table>
+    </div>
+    """
+
+    return dedent(table_html).strip()
+
+
+# ==================================================
+# 7. HALAMAN UTAMA PAGE 2
+# ==================================================
 
 def run():
 
+    # CEK FILE CSV
     if not FILE_PATH.exists():
-        st.error("File CSV tidak ditemukan. Pastikan file berada satu folder dengan page2.py.")
+
+        st.error(
+            f"File CSV tidak ditemukan: {NAMA_FILE}. "
+            "Pastikan CSV berada satu folder dengan page2.py."
+        )
+
         return
 
+    # MEMBACA DATA
     try:
-        df = load_data()
-    except Exception as e:
-        st.error(f"Gagal membaca dataset: {e}")
+        df = load_data(str(FILE_PATH))
+
+    except Exception as error:
+
+        st.error(f"Gagal membaca file CSV: {error}")
         return
 
     if df.empty:
-        st.warning("Dataset belum memiliki data.")
+
+        st.warning("File CSV belum memiliki data.")
         return
 
-    # Cari kolom tahun dan kategori
-    year_col = next(
-        (c for c in df.columns if c.lower() == "tahun"),
-        None
-    )
+    # CEK KOLOM DATA
+    if len(df.columns) == 0:
 
-    category_col = next(
-        (c for c in df.columns if c.lower() == "kategori_pengeluaran"),
-        None
-    )
+        st.error("Kolom CSV tidak terbaca. Periksa format file.")
+        return
 
-    # Periode data
-    if year_col:
-        years = pd.to_numeric(df[year_col], errors="coerce").dropna()
-        period = f"{int(years.min())}–{int(years.max())}" if not years.empty else "-"
-    else:
-        period = "-"
+    # ==================================================
+    # HEADER FOTO DAN JUDUL
+    # ==================================================
 
-    # Jumlah kategori
-    category_count = df[category_col].nunique() if category_col else "-"
+    render_html("""
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-title">
+                Data Pertumbuhan Ekonomi Aceh
+            </div>
+            <div class="hero-subtitle">
+                Informasi pertumbuhan ekonomi berdasarkan
+                komponen pengeluaran, termasuk Migas dan Non-Migas.
+            </div>
+        </div>
+    </div>
+    """)
 
-    # ======================================
-    # HEADER
-    # ======================================
+    # ==================================================
+    # TIGA KOTAK RINGKASAN
+    # ==================================================
 
-    st.markdown(
-        '<div class="data-hero">'
-        '<div class="hero-badge">📊 DATABASE RISET EKONOMI ACEH</div>'
-        '<h1>Data Pertumbuhan Ekonomi Aceh</h1>'
-        '<p>Pusat informasi data dan penelitian pertumbuhan ekonomi Aceh. '
-        'Telusuri data berdasarkan kategori pengeluaran untuk mendukung '
-        'kebutuhan analisis dan penelitian.</p>'
-        '</div>',
-        unsafe_allow_html=True
-    )
+    total_data = len(df)
+    total_kolom = len(df.columns)
+    periode = get_period(df)
 
-    # ======================================
-    # RINGKASAN DATASET
-    # ======================================
-
-    st.markdown(
-        '<div class="section-heading">📌 Ringkasan Dataset</div>',
-        unsafe_allow_html=True
-    )
-
-    col1, col2, col3 = st.columns(3)
+    col1, col2, col3 = st.columns(3, gap="medium")
 
     with col1:
-        st.markdown(
-            f'<div class="summary-card">'
-            f'<div class="summary-label">Jumlah Observasi</div>'
-            f'<div class="summary-value">{len(df):,}</div>'
-            f'</div>',
-            unsafe_allow_html=True
-        )
+
+        render_html(f"""
+        <div class="summary-card card-one">
+            <div class="summary-label">TOTAL DATA</div>
+            <div class="summary-value">{total_data:,}</div>
+        </div>
+        """)
 
     with col2:
-        st.markdown(
-            f'<div class="summary-card">'
-            f'<div class="summary-label">Periode Pengamatan</div>'
-            f'<div class="summary-value">{period}</div>'
-            f'</div>',
-            unsafe_allow_html=True
-        )
+
+        render_html(f"""
+        <div class="summary-card card-two">
+            <div class="summary-label">PERIODE DATA</div>
+            <div class="summary-value">{escape(periode)}</div>
+        </div>
+        """)
 
     with col3:
-        st.markdown(
-            f'<div class="summary-card">'
-            f'<div class="summary-label">Jumlah Kategori</div>'
-            f'<div class="summary-value">{category_count}</div>'
-            f'</div>',
-            unsafe_allow_html=True
-        )
 
-    # ======================================
-    # INFORMASI DATASET
-    # ======================================
+        render_html(f"""
+        <div class="summary-card card-three">
+            <div class="summary-label">JUMLAH KOLOM</div>
+            <div class="summary-value">{total_kolom}</div>
+        </div>
+        """)
 
-    st.markdown(
-        '<div class="info-panel">'
-        '<strong>💡 Informasi Dataset</strong><br>'
-        'Dataset ini berisi data pertumbuhan ekonomi Provinsi Aceh '
-        'berdasarkan kategori pengeluaran. Kamu dapat mencari data '
-        'tertentu dan mengunduh seluruh dataset dalam format CSV.'
-        '</div>',
-        unsafe_allow_html=True
+    # ==================================================
+    # PENCARIAN
+    # ==================================================
+
+    render_html("""
+    <div class="section-title">
+        Database Pertumbuhan Ekonomi
+    </div>
+    <div class="section-description">
+        Cari data berdasarkan tahun, kategori,
+        atau isi kolom lainnya.
+    </div>
+    """)
+
+    keyword = st.text_input(
+        "Cari data",
+        placeholder="Ketik kata kunci yang ingin dicari...",
+        label_visibility="collapsed"
     )
 
-    # ======================================
-    # PENCARIAN DATA
-    # ======================================
+    if keyword.strip():
 
-    st.markdown(
-        '<div class="section-heading">🔎 Telusuri Data</div>',
-        unsafe_allow_html=True
-    )
-
-    search_query = st.text_input(
-        "Masukkan kata kunci pencarian",
-        placeholder="Contoh: 2011, Triwulan IV, Pengeluaran Konsumsi...",
-        key="search_data"
-    )
-
-    if search_query.strip():
-        keyword = search_query.strip()
-
-        mask = df.astype(str).apply(
-            lambda col: col.str.contains(
+        mask = df.apply(
+            lambda column: column.str.contains(
                 keyword,
                 case=False,
-                regex=False,
-                na=False
+                na=False,
+                regex=False
             )
         ).any(axis=1)
 
-        display_df = df.loc[mask].copy()
+        filtered_df = df[mask]
+
     else:
-        display_df = df.copy()
 
-    # ======================================
-    # TABEL DATA
-    # ======================================
-
-    st.markdown(
-        '<div class="section-heading">📋 Database Pertumbuhan Ekonomi</div>',
-        unsafe_allow_html=True
-    )
-
-    st.markdown(
-        f'<div class="result-panel">Menampilkan {len(display_df):,} dari {len(df):,} baris data.</div>',
-        unsafe_allow_html=True
-    )
-
-    if display_df.empty:
-        st.warning("Data tidak ditemukan. Coba gunakan kata kunci yang berbeda.")
-    else:
-        st.dataframe(
-            display_df,
-            use_container_width=True,
-            hide_index=True,
-            height=480
-        )
-
-    # ======================================
-    # DOWNLOAD
-    # ======================================
-
-    st.markdown(
-        '<div class="section-heading">📥 Unduh Dataset</div>',
-        unsafe_allow_html=True
-    )
-
-    csv_data = df.to_csv(
-        index=False,
-        sep=";",
-        encoding="utf-8-sig"
-    )
-
-    st.download_button(
-        label="⬇ Unduh Seluruh Data CSV",
-        data=csv_data,
-        file_name="data_pertumbuhan_ekonomi_aceh.csv",
-        mime="text/csv"
-    )
+        filtered_df = df
 
     st.caption(
-        "File unduhan berisi seluruh dataset, bukan hanya hasil pencarian."
+        f"Menampilkan {len(filtered_df):,} dari {len(df):,} baris data."
     )
 
-    # ======================================
+    # ==================================================
+    # DOWNLOAD DI ATAS TABEL
+    # ==================================================
+
+    render_html("""
+    <div class="section-title">
+        Unduh Data
+    </div>
+    <div class="section-description">
+        Download seluruh data asli dalam format CSV.
+    </div>
+    """)
+
+    original_csv = FILE_PATH.read_bytes()
+
+    st.download_button(
+        label="⬇ DOWNLOAD DATA CSV",
+        data=original_csv,
+        file_name=NAMA_FILE,
+        mime="text/csv",
+        use_container_width=True
+    )
+
+    # ==================================================
+    # TABEL DATA
+    # ==================================================
+
+    render_html("""
+    <div class="section-title">
+        Tabel Data Pertumbuhan Ekonomi
+    </div>
+    """)
+
+    if filtered_df.empty:
+
+        st.warning("Data yang dicari tidak ditemukan.")
+
+    else:
+
+        table_html = create_html_table(filtered_df)
+
+        render_html(table_html)
+
+    # ==================================================
     # FOOTER
-    # ======================================
+    # ==================================================
 
-    st.markdown(
-        '<div class="footer">'
-        'DATABASE PERTUMBUHAN EKONOMI ACEH'
-        '</div>',
-        unsafe_allow_html=True
-    )
+    render_html("""
+    <div class="footer">
+        DATA PERTUMBUHAN EKONOMI ACEH
+    </div>
+    """)
 
+
+# ==================================================
+# 8. JALANKAN PAGE 2
+# ==================================================
 
 run()
