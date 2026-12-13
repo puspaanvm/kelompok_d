@@ -45,9 +45,9 @@ pages = [
 # MENAMPILKAN NAVIGASI
 # ==========================================
 
-<<<<<<< HEAD
 
-=======
+
+
 pg = st.navigation(
     pages,
     position="sidebar",
@@ -55,4 +55,4 @@ pg = st.navigation(
 )
 
 pg.run()
->>>>>>> 29484c1d105d52cc0c2535ec2b06f991497f5ab0
+
