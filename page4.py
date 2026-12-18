@@ -29,8 +29,7 @@ MEMBERS = [
      "task": "Dashboard profil pembuat website", "foto": ""},
 ]
 
-CONTACT_EMAIL = "[Tambahkan email]"
-CONTACT_PERSON = "[Tambahkan kontak]"
+
 
 REFERENCES = [
     "Badan Pusat Statistik Provinsi Aceh.",
