@@ -17,7 +17,7 @@ st.set_page_config(
 # PENGATURAN (edit di sini)
 # ==============================
 
-PERIODE = "2015–2024"      # sesuaikan dengan data
+PERIODE = "2011–2023"      # sesuaikan dengan data
 SUMBER = "BPS Aceh"        # sesuaikan dengan sumber data
 
 # Taruh foto Aceh (jpg/png/webp) di folder "foto_aceh" di samping file ini.
