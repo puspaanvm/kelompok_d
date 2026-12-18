@@ -19,14 +19,14 @@ st.set_page_config(
 
 # "foto" opsional: nama file di folder "foto_tim" (mis. "fabiano.jpg"). Kosongkan "" untuk inisial.
 MEMBERS = [
-    {"name": "Alaudy Utari Avril Hawahni", "nim": "NIM: [Isi NIM]",
-     "task": "[Isi pembagian tugas]", "foto": ""},
-    {"name": "Muhammad Fabiano", "nim": "NIM: [Isi NIM]",
-     "task": "[Isi pembagian tugas]", "foto": ""},
-    {"name": "Nada", "nim": "NIM: [Isi NIM]",
-     "task": "[Isi pembagian tugas]", "foto": ""},
+    {"name": "Alaudy Utari Avril Hawarni", "nim": "NIM: 021002401003",
+     "task": "Pengumpulan data pertumbuhan ekonomi Aceh", "foto": ""},
+    {"name": "Muhammad Fabiano", "nim": "NIM: 021002401004",
+     "task": "Dashboard profil pembuka dan latar belakang", "foto": ""},
+    {"name": "Nada", "nim": "NIM: 021002401021",
+     "task": "Pembuat visualisasi data", "foto": ""},
     {"name": "Puspa Nevi Melinda", "nim": "NIM: 021002405005",
-     "task": "[Isi pembagian tugas]", "foto": ""},
+     "task": "Dashboard profil pembuat website", "foto": ""},
 ]
 
 CONTACT_EMAIL = "[Tambahkan email]"
@@ -34,11 +34,10 @@ CONTACT_PERSON = "[Tambahkan kontak]"
 
 REFERENCES = [
     "Badan Pusat Statistik Provinsi Aceh.",
-    "[Tambahkan judul publikasi BPS]",
-    "[Tambahkan referensi lainnya]",
+    
 ]
 
-PERIODE = "2015–2024"
+PERIODE = "2011–2023"
 
 # ==========================================
 # LOKASI FOLDER
