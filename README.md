@@ -9,4 +9,5 @@ Tugas kelompok d
 4. .[Fabiano](https://github.com/fabianotester10-alt)
 
 ## Link Aplikasi Streamlit
-Aplikasi tugas kelompok dapat diakses .[di sini](https://kelompokd-pxa8uthu9q3kfi4zmzafwu.streamlit.app)
+
+Aplikasi tugas kelompok dapat diakses [di sini](https://kelompokd-6axgbhgu4wzudaqc5x3ywu.streamlit.app/).
